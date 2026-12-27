@@ -26,20 +26,6 @@ Backend-first developer from Brazil 🇧🇷. I like logic, complex systems and 
 
 <p align="center">⛧ ─────── ✠ ─────── ⛧</p>
 
-## Featured
-
-### 💸 [MiFinance](https://meucaixa-yq6d97.netlify.app)
-
-Offline-first personal finance PWA focused on forecasting and planning, built in a team of 3.
-
-| | |
-|---|---|
-| **Core** | Flutter Web · Dart |
-| **Data** | Supabase (PostgreSQL · Auth · Row Level Security) · IndexedDB |
-| **Quality & CI/CD** | Flutter Test · GitHub Actions · Netlify |
-
-[![Live app](https://img.shields.io/badge/Live-MiFinance-1c1c1c?style=flat-square&labelColor=000000)](https://meucaixa-yq6d97.netlify.app)
-
 ### 🌐 [Personal Portfolio](https://ant762.vercel.app)
 
 Interactive portfolio with WebGL shader background, scroll-driven motion and sound, available in English, Spanish and Portuguese.
